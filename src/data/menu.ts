@@ -51,7 +51,7 @@ export const menu: MenuGroup[] = [
     {name:'Callo de hacha · 100 g',price:'$200',description:'Por peso; preparado o natural al mismo precio'},
     {name:'Tentáculo de pulpo',price:'$80'},
     {name:'Botana de mariscos al gusto',price:'A cotizar',description:'Precio según ingredientes y cantidades'},
-    {name:'Tostitos preparados',price:'$100',description:'Con aguachile o ceviche a elección'}
+    {name:'Tostitos preparados',price:'$120',description:'Con aguachile o ceviche a elección'}
   ]},
   {title:'Bebidas y preparados',emoji:'🥤',items:[
     {name:'Coca-Cola',price:'$25'},
